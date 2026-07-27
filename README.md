@@ -1,65 +1,35 @@
-# AI Study Planner
+<div align="center">
 
-A responsive React application that converts subjects, syllabus topics, priorities, difficulty levels, exam date and available study time into a personalized daily study schedule.
+# 🧠 AI Study Planner
 
-## Features
+### Transform Your Syllabus into a Smart Daily Study Roadmap
 
-- Add unlimited subjects and topics
-- Priority and difficulty-based scheduling
-- Daily session generation
-- Revision and practice sessions
-- Weekly rest day support
-- Progress tracking
-- LocalStorage persistence
-- CSV download
-- Print-friendly plan
-- Dark mode
-- Responsive design
-- No paid AI API required
+A modern productivity application that intelligently generates personalized study schedules based on your syllabus, exam deadline, topic priority, difficulty level, and available study hours.
 
-## Tech Stack
+<p>
+  <img src="https://img.shields.io/badge/React-19-blue?logo=react">
+  <img src="https://img.shields.io/badge/Vite-Latest-purple?logo=vite">
+  <img src="https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript">
+  <img src="https://img.shields.io/badge/Responsive-Yes-success">
+  <img src="https://img.shields.io/badge/Dark%20Mode-Available-black">
+  <img src="https://img.shields.io/badge/License-MIT-green">
+</p>
 
-- React
-- Vite
-- JavaScript
-- date-fns
-- React Icons
-- LocalStorage
+### 🚀 Live Demo
 
-## Run Locally
+<p>
+  <a href="https://ai-int-study-planner.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_Now-00C853?style=for-the-badge" alt="Live Demo">
+  </a>
+</p>
 
-```bash
-npm install
-npm run dev
-```
+### 🔗 Quick Links
 
-Open the URL displayed in the terminal.
+🌐 **Live Demo:** https://ai-int-study-planner.netlify.app/  
+📂 **Source Code:** https://github.com/vishnupriyac240307/ai-study-planner
 
-## Build
+⭐ **Experience the complete AI-powered study planning workflow directly in your browser.**
 
-```bash
-npm run build
-npm run preview
-```
+</div>
 
-## GitHub Push Commands
-
-```bash
-git init
-git add .
-git commit -m "Build AI Study Planner"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/ai-study-planner.git
-git push -u origin main
-```
-
-## Future Enhancements
-
-- Login and cloud synchronization
-- Notifications and reminders
-- Calendar integration
-- PDF export
-- AI-generated topic explanations
-- Pomodoro timer
-- Study streak dashboard
-- Backend with PostgreSQL
+---
